@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > Read the [safety rules](#safety-rule) before you arrive. Every volunteer must attend the 7:30 AM briefing.
 
-## Check-in flow
+## Check-in flows
 
 ```mermaid
 flowchart Id
